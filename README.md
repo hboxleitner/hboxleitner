@@ -6,32 +6,51 @@ Mac software focused on data integrity, performance and intuitive design. / Nati
 
 ## Featured applications / Anwendungen
 
-<table>
-<tr>
-<td width="180" valign="middle"><a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" width="160" alt="FileDuo 3.1 screenshot"></a></td>
-<td valign="middle"><strong>FileDuo 3.1</strong><br>
+### FileDuo 3.1
+
 File Management & Transfer<br>
 File Transfer · File Explorer · CardCopy<br><br>
 <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg"><strong>↓ Download Universal DMG</strong></a> · 5.39 MB<br>
-<a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png">Screenshot ↗</a> · <a href="https://github.com/hboxleitner/FileDuo">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg.sha256">SHA-256</a></td>
-</tr>
-<tr>
-<td width="180" valign="middle"><a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" width="160" alt="CardCopy 7.0 screenshot"></a></td>
-<td valign="middle"><strong>CardCopy 7.0</strong><br>
+<a href="https://github.com/hboxleitner/FileDuo">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg.sha256">SHA-256</a>
+
+<details>
+<summary>Screenshot anzeigen / Show screenshot</summary>
+
+<a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="100%"></a>
+
+</details>
+
+---
+
+### CardCopy 7.0
+
 Memory Card Import<br>
 Standalone application · Eigenständige Anwendung<br><br>
 <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg"><strong>↓ Download Universal DMG</strong></a> · 2.92 MB<br>
-<a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png">Screenshot ↗</a> · <a href="https://github.com/hboxleitner/FileDuo">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg.sha256">SHA-256</a></td>
-</tr>
-<tr>
-<td width="180" valign="middle"><a href="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png"><img src="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png" width="160" alt="FolderSync 4.2.7 screenshot"></a></td>
-<td valign="middle"><strong>FolderSync 4.2.7</strong><br>
+<a href="https://github.com/hboxleitner/FileDuo">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg.sha256">SHA-256</a>
+
+<details>
+<summary>Screenshot anzeigen / Show screenshot</summary>
+
+<a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="100%"></a>
+
+</details>
+
+---
+
+### FolderSync 4.2.7
+
 Folder Synchronization<br>
 Scheduled synchronization · Menüleistenintegration<br><br>
 <a href="https://github.com/hboxleitner/FolderSync/releases/download/v4.2.7/FolderSync-4.2.7.dmg"><strong>↓ Download Universal DMG</strong></a><br>
-<a href="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png">Screenshot ↗</a> · <a href="https://github.com/hboxleitner/FolderSync">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FolderSync/releases/download/v4.2.7/FolderSync-4.2.7.dmg.sha256">SHA-256</a></td>
-</tr>
-</table>
+<a href="https://github.com/hboxleitner/FolderSync">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FolderSync/releases/download/v4.2.7/FolderSync-4.2.7.dmg.sha256">SHA-256</a>
+
+<details>
+<summary>Screenshot anzeigen / Show screenshot</summary>
+
+<a href="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png"><img src="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png" alt="FolderSync 4.2.7 screenshot" width="100%"></a>
+
+</details>
 
 ## Development philosophy / Entwicklungsphilosophie
 
