@@ -18,9 +18,9 @@ File Transfer · File Explorer · CardCopy<br><br>
 </table>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Screenshot%20anzeigen%20%2F%20Show%20screenshot-249B50?style=for-the-badge" alt="Screenshot anzeigen / Show screenshot"></summary>
+<summary>🟩 <strong>Screenshot anzeigen / Show screenshot</strong></summary>
 
-<a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="100%"></a>
+<img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="100%">
 
 </details>
 
@@ -38,9 +38,9 @@ Standalone application · Eigenständige Anwendung<br><br>
 </table>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Screenshot%20anzeigen%20%2F%20Show%20screenshot-249B50?style=for-the-badge" alt="Screenshot anzeigen / Show screenshot"></summary>
+<summary>🟩 <strong>Screenshot anzeigen / Show screenshot</strong></summary>
 
-<a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="100%"></a>
+<img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="100%">
 
 </details>
 
@@ -58,9 +58,9 @@ Scheduled synchronization · Menüleistenintegration<br><br>
 </table>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Screenshot%20anzeigen%20%2F%20Show%20screenshot-249B50?style=for-the-badge" alt="Screenshot anzeigen / Show screenshot"></summary>
+<summary>🟩 <strong>Screenshot anzeigen / Show screenshot</strong></summary>
 
-<a href="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png"><img src="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png" alt="FolderSync 4.2.7 screenshot" width="100%"></a>
+<img src="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png" alt="FolderSync 4.2.7 screenshot" width="100%">
 
 </details>
 
