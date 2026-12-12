@@ -8,11 +8,19 @@ Mac software focused on data integrity, performance and intuitive design. / Nati
 
 ### FileDuo — File Management & Transfer
 
-**Two panels. One workflow.** A dual-pane file manager with SHA-256 verification, no-overwrite copying, recoverable jobs and NAS support. / Zwei-Fenster-Dateimanager mit sicherem Kopierkern, Wiederaufnahme und NAS-Unterstützung.
+**Three workspaces. One application.** Fast dual-pane file manager, verified transfers and integrated CardCopy. / Schneller Dateimanager, Dateiübertragung und integrierter Speicherkarten-Import.
 
-[**Download DMG (2.0 RC3)**](https://github.com/hboxleitner/FileDuo/releases/download/v2.0.0-rc3/FileDuo-2.0-RC3-Universal-Testbuild.dmg) · [Project](https://github.com/hboxleitner/FileDuo) · [Releases](https://github.com/hboxleitner/FileDuo/releases)
+[**Download FileDuo 3.1 DMG**](https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg) · [Project](https://github.com/hboxleitner/FileDuo) · [SHA-256](https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg.sha256)
 
-[![FileDuo screenshot](https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/FileDuo-anonymisiert.png)](https://github.com/hboxleitner/FileDuo)
+[![FileDuo screenshot](https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png)](https://github.com/hboxleitner/FileDuo)
+
+### CardCopy — Memory Card Import
+
+Standalone memory card import with SHA-256 verification, profiles and conflict handling. / Eigenständiger Speicherkarten-Import mit Prüfsummen, Profilen und Konfliktverwaltung.
+
+[**Download CardCopy 7.0 DMG**](https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg) · [Project](https://github.com/hboxleitner/FileDuo) · [SHA-256](https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg.sha256)
+
+[![CardCopy screenshot](https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png)](https://github.com/hboxleitner/FileDuo)
 
 ### FolderSync — Folder Synchronization
 
@@ -31,6 +39,6 @@ Mac software focused on data integrity, performance and intuitive design. / Nati
 
 ## Safety / Sicherheit
 
-FileDuo RC3 is a pre-release. Both DMGs are not Apple-notarized. Verify checksums and test with disposable data first. FolderSync may delete destination-only files: keep a separate versioned backup.
+FileDuo 3.1, CardCopy 7.0 and FolderSync are not Apple-notarized. Verify checksums and test with disposable data. FileDuo Command-Backspace can permanently delete NAS files and folders without confirmation; FolderSync may delete destination-only files. Keep independent backups.
 
-FileDuo RC3 ist eine Vorabversion. Beide DMGs sind nicht Apple-notarisiert. Prüfsummen kontrollieren und zunächst mit entbehrlichen Daten testen. FolderSync kann ausschließlich im Ziel vorhandene Dateien löschen: separate versionierte Sicherung behalten.
+FileDuo 3.1, CardCopy 7.0 und FolderSync sind nicht Apple-notarisiert. Prüfsummen kontrollieren und mit Testdaten prüfen. FileDuo kann NAS-Dateien und Ordner mit ⌘⌫ ohne Rückfrage endgültig löschen; FolderSync kann ausschließlich im Ziel vorhandene Dateien löschen. Unabhängige Backups behalten.
