@@ -8,7 +8,7 @@ Mac software focused on data integrity, performance and intuitive design. / Nati
 
 <table>
 <tr>
-<td width="180" valign="top"><a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="160"></a></td>
+<td width="180" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="160"></td>
 <td valign="middle"><strong>FileDuo 3.1</strong><br>
 File Management & Transfer<br>
 File Transfer · File Explorer · CardCopy<br><br>
@@ -28,7 +28,7 @@ File Transfer · File Explorer · CardCopy<br><br>
 
 <table>
 <tr>
-<td width="180" valign="top"><a href="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="160"></a></td>
+<td width="180" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="160"></td>
 <td valign="middle"><strong>CardCopy 7.0</strong><br>
 Memory Card Import<br>
 Standalone application · Eigenständige Anwendung<br><br>
@@ -48,7 +48,7 @@ Standalone application · Eigenständige Anwendung<br><br>
 
 <table>
 <tr>
-<td width="180" valign="top"><a href="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png"><img src="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png" alt="FolderSync 4.2.7 screenshot" width="160"></a></td>
+<td width="180" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FolderSync/main/docs/Screenshot-4.2.7.png" alt="FolderSync 4.2.7 screenshot" width="160"></td>
 <td valign="middle"><strong>FolderSync 4.2.7</strong><br>
 Folder Synchronization<br>
 Scheduled synchronization · Menüleistenintegration<br><br>
