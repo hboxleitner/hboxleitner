@@ -1,38 +1,42 @@
-# macOS Software & Utilities
+# Mac & iPad Software & Utilities
 
 **Native apps. Reliable workflows.**
 
-Mac software focused on data integrity, performance and intuitive design. / Native Mac-Anwendungen mit Schwerpunkt auf Datensicherheit, Performance und intuitiver Bedienung.
+Mac and iPad software focused on data integrity, performance and intuitive design. / Native Mac- und iPad-Anwendungen mit Schwerpunkt auf Datensicherheit, Performance und intuitiver Bedienung.
 
 ## Featured applications / Anwendungen
 
+**17.12.2026 — FileDuo 3.1.1 and CardCopy 7.0.1 are submitted for Mac App Store review; not yet published. / Beide Apps sind zur Prüfung eingereicht, noch nicht veröffentlicht.**
+
+The direct-download DMGs for FileDuo and CardCopy are older versions. / Die Direktdownloads für FileDuo und CardCopy sind ältere Versionen.
+
 <table>
 <tr>
-<td width="220" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="200"></td>
-<td valign="middle"><strong>FileDuo 3.1</strong><br>
+<td width="220" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/store/fileduo-01-FileExplorer-Dunkel.jpg" alt="FileDuo 3.1.1 screenshot" width="200"></td>
+<td valign="middle"><strong>FileDuo 3.1.1</strong><br>Mac App Store: submitted for review · noch nicht veröffentlicht<br>
 File Management & Transfer<br>
-File Transfer · File Explorer · CardCopy<br><br>
-<a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg"><strong>↓ Download Universal DMG</strong></a> · 5.39 MB<br>
+File Transfer · File Explorer · CardCopy<br><a href="https://hboxleitner.github.io/FileDuo/">Website · Support</a><br><br>
+<a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg"><strong>↓ Previous DMG (3.1)</strong></a> · 5.39 MB<br>
 <a href="https://github.com/hboxleitner/FileDuo">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/FileDuo-3.1-Universal-Unnotarized.dmg.sha256">SHA-256</a><br><br>
 <details>
 <summary><strong>Screenshot anzeigen / Show screenshot</strong></summary>
 
-<img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/FileDuo-File-Explorer.png" alt="FileDuo 3.1 screenshot" width="100%">
+<img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/store/fileduo-01-FileExplorer-Dunkel.jpg" alt="FileDuo 3.1.1 screenshot" width="100%">
 
 </details>
 </td>
 </tr>
 <tr>
-<td width="220" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="200"></td>
-<td valign="middle"><strong>CardCopy 7.0</strong><br>
+<td width="220" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/store/cardcopy-01-CardCopy-Dunkel.jpg" alt="CardCopy 7.0.1 screenshot" width="200"></td>
+<td valign="middle"><strong>CardCopy 7.0.1</strong><br>Mac App Store: submitted for review · noch nicht veröffentlicht<br>
 Memory Card Import<br>
-Standalone application · Eigenständige Anwendung<br><br>
-<a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg"><strong>↓ Download Universal DMG</strong></a> · 2.92 MB<br>
+Standalone application · Eigenständige Anwendung<br><a href="https://hboxleitner.github.io/FileDuo/cardcopy.html">Website · Support</a><br><br>
+<a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg"><strong>↓ Previous DMG (7.0)</strong></a> · 2.92 MB<br>
 <a href="https://github.com/hboxleitner/FileDuo">Project / Projekt</a> · <a href="https://github.com/hboxleitner/FileDuo/releases/download/v3.1.0/CardCopy-7.0-Universal-Unnotarized.dmg.sha256">SHA-256</a><br><br>
 <details>
 <summary><strong>Screenshot anzeigen / Show screenshot</strong></summary>
 
-<img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/CardCopy.png" alt="CardCopy 7.0 screenshot" width="100%">
+<img src="https://raw.githubusercontent.com/hboxleitner/FileDuo/main/docs/screenshots/store/cardcopy-01-CardCopy-Dunkel.jpg" alt="CardCopy 7.0.1 screenshot" width="100%">
 
 </details>
 </td>
@@ -52,7 +56,13 @@ Scheduled synchronization · Menüleistenintegration<br><br>
 </details>
 </td>
 </tr>
+<tr>
+<td width="220" valign="top"><img src="https://raw.githubusercontent.com/hboxleitner/StarImport/main/assets/de-dark.jpeg" alt="StarImport 1.1 for iPad" width="200"></td>
+<td valign="middle"><strong>StarImport 1.1</strong><br>iPad · Photo import into Apple Photos or Lightroom<br><a href="https://hboxleitner.github.io/StarImport/">Documentation / Anleitung &amp; Support</a> · <a href="https://github.com/hboxleitner/StarImport">Project / Projekt</a><br>starimport@gmx.de</td>
+</tr>
 </table>
+
+FileDuo &amp; CardCopy: <a href="https://hboxleitner.github.io/FileDuo/privacy.html">Datenschutz / Privacy</a> · fileduo@gmx.de
 
 ## Development philosophy / Entwicklungsphilosophie
 
