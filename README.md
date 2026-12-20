@@ -10,7 +10,7 @@ Praktische Anwendungen zum Verwalten, Übertragen und Sichern von Dateien.
 *Thoughtful software for organizing, transferring and protecting your files.*
 
 <a href="https://hboxleitner.github.io/">
-  <img src="https://hboxleitner.github.io/simplyeject-overview-de.webp" width="880" alt="SimplyEject – echte App-Screenshots mit Laufwerksübersicht und Desktop-Widget">
+  <img src="https://hboxleitner.github.io/media/software-showcase.svg" width="100%" alt="Software-Portfolio mit Screenshots von FileDuo, SimplyEject, CardCopy, StarImport und FolderSync">
 </a>
 
 ### [🌐 Alle Apps, Screenshots & Support ansehen](https://hboxleitner.github.io/)
