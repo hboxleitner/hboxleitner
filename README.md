@@ -17,7 +17,7 @@ Praktische Anwendungen zum Verwalten, Übertragen und Sichern von Dateien.
 
 [**English website / Englische Version**](https://hboxleitner.github.io/en.html)
 
-<sub>Die Anwendungen werden über ihre offiziellen Produktseiten und – soweit verfügbar – den Apple App Store angeboten. Entwicklungs-Repositories sind nicht öffentlich.  
-Apps are presented on their official product pages and, where available, on the Apple App Store. Development repositories are private.</sub>
+<sub>Alle Anwendungen, Screenshots und Supportinformationen findest du auf der zentralen Webseite. Der Vertrieb erfolgt – soweit verfügbar – über den Apple App Store.  
+Find applications, screenshots and support on the central website. Apps are distributed via the Apple App Store where available.</sub>
 
 </div>
