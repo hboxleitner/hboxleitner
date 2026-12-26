@@ -4,14 +4,17 @@
 
 ### Native Apps für Mac und iPad · Native apps for Mac and iPad
 
-**FileDuo · CardCopy · FolderSync · StarImport · SimplyEject**
+**FileDuo · CardCopy · FolderSync · StarImport · SimplyEject · [MotivTag](https://hboxleitner.github.io/MotivTag/)**
 
-Praktische Anwendungen zum Verwalten, Übertragen und Sichern von Dateien.  
-*Thoughtful software for organizing, transferring and protecting your files.*
+Apps für Dateiverwaltung, Datensicherung und Sportfotografie.  
+*Apps for file management, backups and sports photography.*
 
 <a href="https://hboxleitner.github.io/">
-  <img src="https://hboxleitner.github.io/media/software-showcase.svg" width="100%" alt="Software-Portfolio mit Screenshots von FileDuo, SimplyEject, CardCopy, StarImport und FolderSync">
+  <img src="https://hboxleitner.github.io/media/software-showcase.svg?v=6" width="100%" alt="Software-Portfolio mit FileDuo, MotivTag, SimplyEject, CardCopy, StarImport und FolderSync">
 </a>
+
+**[MotivTag für Mac und iPad](https://hboxleitner.github.io/MotivTag/)** · Startnummern erkennen und Sportfotos beschriften  
+*[Recognize bib numbers and caption sports photos](https://hboxleitner.github.io/MotivTag/en.html)*
 
 ### [🌐 Alle Apps, Screenshots & Support ansehen](https://hboxleitner.github.io/)
 
