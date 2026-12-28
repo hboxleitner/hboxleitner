@@ -16,6 +16,9 @@ Apps für Dateiverwaltung, Datensicherung und Sportfotografie.
 **[MotivTag für Mac und iPad](https://hboxleitner.github.io/MotivTag/)** · Startnummern erkennen und Sportfotos beschriften  
 *[Recognize bib numbers and caption sports photos](https://hboxleitner.github.io/MotivTag/en.html)*
 
+[**Für iPad im App Store**](https://apps.apple.com/de/app/motivtag/id6852519175) · [**Get it for iPad**](https://apps.apple.com/de/app/motivtag/id6852519175?l=en-GB)  
+Mac · Warten auf Prüfung / Waiting for review
+
 ### [🌐 Alle Apps, Screenshots & Support ansehen](https://hboxleitner.github.io/)
 
 [**English website / Englische Version**](https://hboxleitner.github.io/en.html)
